@@ -1,4 +1,4 @@
-# Pruebas de aceptación, evidencias y troubleshooting
+# Pruebas de aceptación y troubleshooting
 
 ## 1. Resumen de las prácticas
 
