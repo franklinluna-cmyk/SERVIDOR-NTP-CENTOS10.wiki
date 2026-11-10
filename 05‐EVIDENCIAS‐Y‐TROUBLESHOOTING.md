@@ -1,31 +1,23 @@
 # Pruebas de aceptación, evidencias y troubleshooting
 
-## 1. Evidencias de las prácticas
+## 1. Resumen de las prácticas
 
-| Servicio | Actividad documentada |
-|---|---|
-| SSH | instalación y activación de sshd, regla Firewalld y conexión mediante MobaXterm |
-| NTP | instalación de Chrony, edición de chrony.conf, activación de chronyd y comandos chronyc |
-| FTP | instalación de VSFTPD, usuario ftpandres, conexión en MobaXterm y transferencia de prueba.txt |
-| HTTP | instalación de Apache, creación de index.html, pruebas con apachectl y curl y acceso desde Windows |
+| **Servicio** | **Actividad documentada** |
+| ------------ | -------------------------- |
+| SSH          | instalación y activación de sshd, regla Firewalld y conexión mediante MobaXterm |
+| NTP          | instalación de Chrony, edición de chrony.conf, activación de chronyd y comandos chronyc |
+| FTP          | instalación de VSFTPD, usuario ftpandres, conexión en MobaXterm y transferencia de prueba.txt |
+| HTTP         | instalación de Apache, creación de index.html, pruebas con apachectl y curl y acceso desde Windows |
 
-La práctica FTP incluye el texto comprobado: `Prueba FTP de Andres Luna.`
+En la prueba FTP se utiliza el archivo `prueba.txt`, con el contenido `Prueba FTP de Andres Luna.`
 
-## 2. Capturas para la entrega
+## 2. Forma de comprobación
 
-Adjuntar capturas reales tomadas en el laboratorio. No utilizar imágenes simuladas.
+Las prácticas se documentan mediante la descripción de las configuraciones, los comandos utilizados y los resultados de las pruebas realizadas en el laboratorio.
 
-| N.º | Captura | Contenido |
-|---:|---|---|
-| 1 | SSH | sesión de MobaXterm conectada a CentOS |
-| 2 | NTP | chrony.conf y salida de chronyc sources / tracking |
-| 3 | FTP - usuario | cuenta ftpandres con shell /sbin/nologin y sin permisos sudo |
-| 4 | FTP - restricción | directorio HOME y carpeta archivos con sus permisos |
-| 5 | FTP - SELinux | contexto de la carpeta de transferencia y booleano aplicado |
-| 6 | FTP - transferencia | archivo prueba.txt subido y descargado |
-| 7 | HTTP | apachectl configtest y página en el navegador |
-| 8 | HTTP - SELinux | contexto httpd_sys_content_t de /var/www/html |
-| 9 | Firewall | reglas de los servicios trabajados |
+Las comprobaciones se efectúan directamente en CentOS y desde Windows mediante MobaXterm. No se incluyen fotografías, imágenes ni capturas de pantalla, de acuerdo con las indicaciones del docente.
+
+Las pruebas de aceptación y los comandos de diagnóstico permiten comprobar el funcionamiento de cada servicio y revisar posibles errores.
 
 ## 3. Pruebas de aceptación
 
