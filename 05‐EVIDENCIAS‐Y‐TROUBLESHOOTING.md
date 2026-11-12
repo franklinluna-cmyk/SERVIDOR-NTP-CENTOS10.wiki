@@ -76,7 +76,7 @@ Para restaurar el contexto web estándar:
 sudo restorecon -Rv /var/www/html
 ```
 
-Para FTP, comprobar que la carpeta de transferencia tenga el tipo asignado y que el booleano habilitado corresponda a la política instalada. No desactivar SELinux para resolver el problema.
+
 
 ## 5. Referencias técnicas
 
